@@ -1,0 +1,7 @@
+# library used:
+
+pandas
+pymysql
+sqlalchemy (create_engine)
+psycopg2
+
